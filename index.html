@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Space Camp Texas</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;color:#fff;font-family:'Segoe UI',system-ui,sans-serif;min-height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.stars{position:fixed;inset:0;background:radial-gradient(2px 2px at 20% 30%,#fff,transparent),radial-gradient(2px 2px at 40% 70%,#fff,transparent),radial-gradient(1px 1px at 90% 40%,#fff,transparent),radial-gradient(1px 1px at 60% 10%,#fff,transparent),radial-gradient(2px 2px at 10% 80%,#fff,transparent),radial-gradient(1px 1px at 70% 60%,#fff,transparent),radial-gradient(1px 1px at 80% 90%,#fff,transparent),radial-gradient(1px 1px at 30% 50%,#fff,transparent);background-size:300px 300px;animation:drift 60s linear infinite}
+@keyframes drift{from{transform:translateY(0)}to{transform:translateY(-300px)}}
+.container{text-align:center;padding:2rem;position:relative;z-index:1}
+.rocket{font-size:5rem;animation:launch 3s ease-in-out infinite}
+@keyframes launch{0%,100%{transform:translateY(0)}50%{transform:translateY(-15px)}}
+h1{font-size:3rem;font-weight:200;letter-spacing:.15em;text-transform:uppercase;margin-bottom:.5rem}
+h1 span{font-weight:800;color:#FF6B35}
+.sub{opacity:.5;font-size:1rem;margin-bottom:2rem}
+.countdown{font-family:'Courier New',monospace;font-size:1.5rem;color:#FF6B35;margin-bottom:1rem}
+.info{font-size:.85rem;opacity:.4}
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<div class="container">
+<div class="rocket">🚀</div>
+<h1>Space Camp <span>TX</span></h1>
+<p class="sub">The final frontier starts in Texas.</p>
+<div class="countdown">T-MINUS: COMING SOON</div>
+<p class="info">spacecamptx.com · txspacecoast.com</p>
+</div>
+</body>
+</html>
